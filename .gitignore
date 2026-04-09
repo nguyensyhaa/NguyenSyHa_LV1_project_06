@@ -1,0 +1,5 @@
+data/processed/ip_locations.csv
+ip2location_db/IP2LOCATION-LITE-DB11.BIN
+ip2location_db/LICENSE_LITE.TXT
+ip2location_db/README_LITE.TXT
+scripts/step6/venv/
